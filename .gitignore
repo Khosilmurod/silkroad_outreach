@@ -1,0 +1,7 @@
+.env
+outreach.db
+outreach_session.session
+__pycache__/
+*.session
+*.session-journal
+users.csv
